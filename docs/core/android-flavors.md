@@ -1,6 +1,6 @@
----
-title: "Android Flavors"
-id: 'android-flavors'
+---Jarvis
+title: "jarvis"
+id: 'jarvis'
 ---
 
 The ![Android](/assets/android.svg) Android app is being offered in 2 different flavors: `full` and `minimal`.
